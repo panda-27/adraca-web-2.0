@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  /* Adraca Design System - Color Palette */
+  --background: #F9FAFB;
+  --glass-surface: #FFFFFF;
+  --text-primary: #111827;
+  --text-secondary: #6B7280;
+  
+  /* Aurora Cool Gradient */
+  --azure: #0055FF;
+  --electric: #8F00FF;
+}
+
+@theme inline {
+  /* Base Colors */
+  --color-background: var(--background);
+  --color-glass-surface: var(--glass-surface);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  
+  /* Accent Colors */
+  --color-azure: var(--azure);
+  --color-electric: var(--electric);
+  
+  /* Fonts */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  
+  /* Radius Tokens */
+  --radius-card: 1.5rem; /* rounded-3xl = 24px */
+  --radius-button: 9999px; /* rounded-full */
+  
+  /* Shadow Tokens */
+  --shadow-glass-rest: 0 20px 25px -5px rgb(99 102 241 / 0.1), 0 8px 10px -6px rgb(99 102 241 / 0.1);
+  --shadow-glass-hover: 0 25px 50px -12px rgb(99 102 241 / 0.2);
+}
+
+body {
+  background: var(--background);
+  color: var(--text-primary);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
