@@ -1,105 +1,68 @@
-"use client";
+'use client';
 
-import { usePathname, useRouter } from "@/src/i18n/routing";
-import { motion } from "framer-motion";
-import { useState, useTransition } from "react";
-import { cn } from "@/lib/utils";
-import { Globe } from "lucide-react";
+import { useLocale } from 'next-intl';
+import { usePathname, useRouter } from '@/src/i18n/routing';
+import { motion } from 'framer-motion';
+import { useTransition } from 'react';
+import clsx from 'clsx';
 
-const locales = [
-    { code: "en", label: "EN", name: "English" },
-    { code: "de", label: "DE", name: "Deutsch" },
-    { code: "fr", label: "FR", name: "Français" },
-] as const;
+const LANGUAGES = [
+    { code: 'en', label: 'EN' },
+    { code: 'de', label: 'DE' },
+    { code: 'fr', label: 'FR' },
+    { code: 'es', label: 'ES' },
+    { code: 'it', label: 'IT' },
+    { code: 'ja', label: 'JA' },
+    { code: 'hi', label: 'HI' },
+    { code: 'ar', label: 'AR' },
+];
 
 /**
- * LanguageSwitcher - Liquid Glass language toggle
- * Features:
- * - Glassmorphic pill design with backdrop blur
- * - Smooth sliding indicator with framer-motion
- * - Preserves user's current page when switching locales
+ * LanguageSwitcher - Mission 8 "Liquid Glass" Language Toggle
+ * 
+ * Design Specs:
+ * - Container: bg-white/10, backdrop-blur-md, border-white/20
+ * - Active State: bg-blue-600/80 sliding pill with layoutId
+ * - Animation: Spring physics (stiffness: 350, damping: 30)
+ * - Functionality: Preserves current page path on locale switch
  */
 export default function LanguageSwitcher() {
+    const locale = useLocale();
     const router = useRouter();
-    const pathname = usePathname();
+    const pathname = usePathname(); // Returns path WITHOUT locale prefix
     const [isPending, startTransition] = useTransition();
 
-    // Extract current locale from pathname
-    const currentLocale = pathname.split("/")[1] || "en";
-    const currentIndex = locales.findIndex((l) => l.code === currentLocale);
-    const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
-
-    const handleLocaleChange = (locale: string) => {
+    const handleSwitch = (newLocale: string) => {
         startTransition(() => {
-            // Use next-intl's router to switch locale while preserving pathname
-            router.replace(pathname, { locale });
+            // Use push with locale option - pathname is already locale-free
+            router.push(pathname, { locale: newLocale });
         });
     };
 
     return (
-        <div
-            className={cn(
-                // Glassmorphic container
-                "relative flex items-center gap-1",
-                "bg-white/50 backdrop-blur-md",
-                "border border-white/60",
-                "rounded-full",
-                "p-1",
-                // Shadow and effects
-                "shadow-glass-rest",
-                "transition-all duration-300",
-                isPending && "opacity-60 pointer-events-none"
-            )}
-        >
-            {/* Sliding background indicator */}
-            <motion.div
-                className="absolute inset-y-1 bg-gradient-to-r from-azure/20 to-electric/20 backdrop-blur-sm rounded-full border border-azure/30"
-                initial={false}
-                animate={{
-                    left: `${currentIndex * 33.333}%`,
-                    width: "33.333%",
-                }}
-                transition={{
-                    type: "spring",
-                    stiffness: 400,
-                    damping: 30,
-                }}
-            />
-
-            {/* Language buttons */}
-            {locales.map((locale, index) => {
-                const isActive = locale.code === currentLocale;
-                const isHovered = hoveredIndex === index;
-
+        <div className="relative flex p-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20 shadow-inner">
+            {LANGUAGES.map((lang) => {
+                const isActive = locale === lang.code;
                 return (
                     <button
-                        key={locale.code}
-                        onClick={() => handleLocaleChange(locale.code)}
-                        onMouseEnter={() => setHoveredIndex(index)}
-                        onMouseLeave={() => setHoveredIndex(null)}
-                        className={cn(
-                            "relative z-10 px-3 py-1.5 rounded-full",
-                            "text-sm font-medium",
-                            "transition-all duration-200",
-                            "min-w-[44px]", // Touch target
-                            isActive
-                                ? "text-azure font-bold"
-                                : "text-slate-600 hover:text-azure"
+                        key={lang.code}
+                        onClick={() => handleSwitch(lang.code)}
+                        disabled={isPending}
+                        className={clsx(
+                            "relative z-10 px-3 py-1.5 text-sm font-medium transition-colors duration-200",
+                            isActive ? "text-white" : "text-slate-300 hover:text-white",
+                            isPending && "opacity-50 cursor-not-allowed"
                         )}
-                        aria-label={`Switch to ${locale.name}`}
-                        title={locale.name}
+                        aria-label={`Switch to ${lang.code.toUpperCase()}`}
                     >
-                        {/* Globe icon for active language */}
+                        {lang.label}
                         {isActive && (
                             <motion.div
-                                initial={{ scale: 0, opacity: 0 }}
-                                animate={{ scale: 1, opacity: 1 }}
-                                className="inline-block mr-1"
-                            >
-                                <Globe className="w-3 h-3 inline" />
-                            </motion.div>
+                                layoutId="active-lang-pill"
+                                className="absolute inset-0 z-[-1] bg-blue-600/80 rounded-full shadow-lg"
+                                transition={{ type: "spring", stiffness: 350, damping: 30 }}
+                            />
                         )}
-                        {locale.label}
                     </button>
                 );
             })}

@@ -1,6 +1,26 @@
 {
-    "HomePage": {
-        "title": "Beyond Generation",
-        "subtitle": "Designed for Action"
+    "Hero": {
+        "title": "Beyond Generation.",
+        "subtitle": "Designed for Action.",
+        "description": "We don't just generate insights; we engineer Agentic AI that executes complex workflows. Move your enterprise from passive data to autonomous performance.",
+        "cta_primary": "Explore Sovereign Solutions",
+        "cta_secondary": "Enter The Lab"
+    },
+    "Navbar": {
+        "home": "Home",
+        "solutions": "Solutions",
+        "industries": "Industries",
+        "lab": "The Lab",
+        "firm": "The Firm",
+        "book": "Book Review"
+    },
+    "Difference": {
+        "title": "The Adraca Difference",
+        "card1_title": "Engineering Rigor",
+        "card1_desc": "Moving beyond 'Strategy & PoC' to industrial-grade, agentic deployment.",
+        "card2_title": "Sovereign Intelligence",
+        "card2_desc": "Architecting secure data fabrics for the US, Europe, and India that respect borders.",
+        "card3_title": "Agentic Workflows",
+        "card3_desc": "Autonomous systems that take action, not just generate text."
     }
 }

@@ -1,0 +1,42 @@
+{
+  "Hero": {
+    "title": "Más Allá de la Generación.",
+    "subtitle": "Diseñado para la Acción.",
+    "description": "No solo generamos conocimientos; diseñamos IA agéntica que ejecuta flujos de trabajo complejos. Lleve su empresa de datos pasivos a rendimiento autónomo.",
+    "cta_primary": "Explorar Soluciones Soberanas",
+    "cta_secondary": "Entrar al Laboratorio"
+  },
+  "Navbar": {
+    "home": "Inicio",
+    "solutions": "Soluciones",
+    "industries": "Industrias",
+    "lab": "El Laboratorio",
+    "firm": "La Firma",
+    "book": "Reservar Revisión"
+  },
+  "Pillars": {
+    "title": "La Diferencia de Adraca",
+    "subtitle": "Tres pilares que definen nuestro enfoque de IA empresarial",
+    "engineering": {
+      "title": "Rigor de Ingeniería",
+      "description": "Más allá de 'Estrategia y PoC' hacia el despliegue agéntico de grado industrial."
+    },
+    "sovereign": {
+      "title": "Inteligencia Soberana",
+      "description": "Arquitectura de estructuras de datos seguras para EE.UU., Europa e India que respetan las fronteras."
+    },
+    "agentic": {
+      "title": "Flujos de Trabajo Agénticos",
+      "description": "Sistemas autónomos que actúan, no solo generan texto."
+    }
+  },
+  "Difference": {
+    "title": "La diferencia de Adraca",
+    "card1_title": "Rigor de ingeniería",
+    "card1_desc": "Ir más allá de la 'Estrategia y PoC' hacia una implementación agente de nivel industrial.",
+    "card2_title": "Inteligencia soberana",
+    "card2_desc": "Diseñar estructuras de datos seguras para EE. UU., Europa e India que respeten las fronteras.",
+    "card3_title": "Flujos de trabajo agentes",
+    "card3_desc": "Sistemas autónomos que actúan, no solo generan texto."
+  }
+}

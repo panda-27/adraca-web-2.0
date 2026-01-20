@@ -2,7 +2,8 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
 // STRICT Source of Truth - 2-letter ISO codes only
-const locales = ['en', 'de', 'fr'];
+// Sovereign Polyglot Architecture: 8 core languages
+const locales = ['en', 'de', 'fr', 'es', 'it', 'ja', 'hi', 'ar'];
 const defaultLocale = 'en';
 
 export function proxy(request: NextRequest) {

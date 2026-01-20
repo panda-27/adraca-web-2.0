@@ -1,6 +1,42 @@
 {
-    "HomePage": {
-        "title": "Au-delà de la Génération",
-        "subtitle": "Conçu pour l'Action"
+  "Hero": {
+    "title": "Au-delà de la Génération.",
+    "subtitle": "Conçu pour l'Action.",
+    "description": "Nous ne générons pas seulement des informations; nous concevons une IA agentique qui exécute des flux de travail complexes. Faites passer votre entreprise de données passives à des performances autonomes.",
+    "cta_primary": "Explorer les Solutions Souveraines",
+    "cta_secondary": "Entrer dans le Laboratoire"
+  },
+  "Navbar": {
+    "home": "Accueil",
+    "solutions": "Solutions",
+    "industries": "Secteurs",
+    "lab": "Le Laboratoire",
+    "firm": "La Firme",
+    "book": "Réserver une Révision"
+  },
+  "Pillars": {
+    "title": "La Différence Adraca",
+    "subtitle": "Trois piliers qui définissent notre approche de l'IA d'entreprise",
+    "engineering": {
+      "title": "Rigueur d'Ingénierie",
+      "description": "Au-delà de 'Stratégie & PoC' vers un déploiement agentique de qualité industrielle."
+    },
+    "sovereign": {
+      "title": "Intelligence Souveraine",
+      "description": "Architecture de structures de données sécurisées pour les États-Unis, l'Europe et l'Inde qui respectent les frontières."
+    },
+    "agentic": {
+      "title": "Flux de Travail Agentiques",
+      "description": "Systèmes autonomes qui agissent, pas seulement générer du texte."
     }
+  },
+  "Difference": {
+    "title": "La différence Adraca",
+    "card1_title": "Rigueur de l'ingénierie",
+    "card1_desc": "Aller au-delà de la « stratégie et PoC » vers un déploiement agentique de qualité industrielle.",
+    "card2_title": "Renseignement souverain",
+    "card2_desc": "Concevoir des structures de données sécurisées pour les États-Unis, l'Europe et l'Inde qui respectent les frontières.",
+    "card3_title": "Flux de travail agents",
+    "card3_desc": "Des systèmes autonomes qui agissent et ne se contentent pas de générer du texte."
+  }
 }

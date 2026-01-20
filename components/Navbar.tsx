@@ -7,6 +7,7 @@ import GradientButton from "./GradientButton";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
+import { useTranslations } from "next-intl";
 
 /**
  * Navbar - Floating, pill-shaped navigation bar
@@ -15,16 +16,17 @@ import { useState } from "react";
 export default function Navbar() {
     const [isOpen, setIsOpen] = useState(false);
     const params = useParams();
+    const t = useTranslations('Navbar');
 
     // Get current locale from URL params
     const currentLocale = (params.locale as string) || "en";
 
     const navLinks = [
-        { href: `/${currentLocale}`, label: "Home" },
-        { href: `/${currentLocale}/solutions`, label: "Solutions" },
-        { href: `/${currentLocale}/industries`, label: "Industries" },
-        { href: `/${currentLocale}/lab`, label: "The" },
-        { href: `/${currentLocale}/firm`, label: "The Firm" },
+        { href: `/${currentLocale}`, label: t('home') },
+        { href: `/${currentLocale}/solutions`, label: t('solutions') },
+        { href: `/${currentLocale}/industries`, label: t('industries') },
+        { href: `/${currentLocale}/lab`, label: t('lab') },
+        { href: `/${currentLocale}/firm`, label: t('firm') },
     ];
 
     return (

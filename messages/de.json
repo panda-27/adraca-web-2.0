@@ -1,6 +1,42 @@
 {
-    "HomePage": {
-        "title": "Jenseits der Generation",
-        "subtitle": "Entwickelt für Aktion"
+  "Hero": {
+    "title": "Jenseits der Generation.",
+    "subtitle": "Entwickelt für Aktion.",
+    "description": "Wir generieren nicht nur Erkenntnisse; wir entwickeln agentische KI, die komplexe Arbeitsabläufe ausführt. Bringen Sie Ihr Unternehmen von passiven Daten zu autonomer Leistung.",
+    "cta_primary": "Souveräne Lösungen erkunden",
+    "cta_secondary": "Das Labor betreten"
+  },
+  "Navbar": {
+    "home": "Startseite",
+    "solutions": "Lösungen",
+    "industries": "Branchen",
+    "lab": "Das Labor",
+    "firm": "Die Firma",
+    "book": "Besprechung buchen"
+  },
+  "Pillars": {
+    "title": "Der Adraca-Unterschied",
+    "subtitle": "Drei Säulen, die unseren Ansatz für Unternehmens-KI definieren",
+    "engineering": {
+      "title": "Ingenieurstrenge",
+      "description": "Über 'Strategie & PoC' hinaus zu industrieller, agentischer Bereitstellung."
+    },
+    "sovereign": {
+      "title": "Souveräne Intelligenz",
+      "description": "Architektur sicherer Datenstrukturen für USA, Europa und Indien, die Grenzen respektieren."
+    },
+    "agentic": {
+      "title": "Agentische Arbeitsabläufe",
+      "description": "Autonome Systeme, die handeln, nicht nur Text generieren."
     }
+  },
+  "Difference": {
+    "title": "Der Adraca-Unterschied",
+    "card1_title": "Technische Strenge",
+    "card1_desc": "Über „Strategie und PoC“ hinaus hin zur industrietauglichen, agentenbasierten Bereitstellung.",
+    "card2_title": "Souveräner Geheimdienst",
+    "card2_desc": "Entwicklung sicherer Datenstrukturen für die USA, Europa und Indien, die Grenzen respektieren.",
+    "card3_title": "Agenten-Workflows",
+    "card3_desc": "Autonome Systeme, die Maßnahmen ergreifen und nicht nur Text generieren."
+  }
 }

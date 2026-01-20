@@ -3,7 +3,8 @@ import { createNavigation } from 'next-intl/navigation';
 
 export const routing = defineRouting({
     // A list of all locales that are supported
-    locales: ['en', 'de', 'fr'],
+    // Sovereign Polyglot Architecture: 8 core languages
+    locales: ['en', 'de', 'fr', 'es', 'it', 'ja', 'hi', 'ar'],
 
     // Used when no locale matches
     defaultLocale: 'en'
