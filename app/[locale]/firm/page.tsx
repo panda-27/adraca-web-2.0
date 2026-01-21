@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslations } from 'next-intl';
 import { GlassCard, GradientButton, Navbar } from "@/components";
 import { motion } from "framer-motion";
 import {
@@ -12,30 +13,28 @@ import {
 } from "lucide-react";
 
 export default function FirmPage() {
+    const t = useTranslations('Firm');
+
     const values = [
         {
             icon: Lightbulb,
-            title: "Innovation First",
-            description:
-                "We constantly push boundaries and embrace new technologies to deliver cutting-edge solutions.",
+            title: t('value1_title'),
+            description: t('value1_desc'),
         },
         {
             icon: Heart,
-            title: "Client-Centric",
-            description:
-                "Your success is our success. We build lasting partnerships based on trust and results.",
+            title: t('value2_title'),
+            description: t('value2_desc'),
         },
         {
             icon: Award,
-            title: "Excellence",
-            description:
-                "We maintain the highest standards in everything we do, from code quality to customer service.",
+            title: t('value3_title'),
+            description: t('value3_desc'),
         },
         {
             icon: Globe,
-            title: "Global Reach",
-            description:
-                "Working with clients worldwide, bringing international expertise to every project.",
+            title: t('value4_title'),
+            description: t('value4_desc'),
         },
     ];
 
@@ -52,15 +51,13 @@ export default function FirmPage() {
                         className="text-center mb-16"
                     >
                         <h1 className="text-5xl md:text-6xl font-bold text-primary mb-6">
-                            About{" "}
+                            {t('title')}{" "}
                             <span className="bg-gradient-to-r from-azure to-electric bg-clip-text text-transparent">
-                                The Firm
+                                {t('title_highlight')}
                             </span>
                         </h1>
                         <p className="text-xl text-secondary max-w-3xl mx-auto">
-                            A technology consultancy dedicated to transforming businesses
-                            through innovative software solutions and strategic digital
-                            transformation.
+                            {t('description')}
                         </p>
                     </motion.div>
 
@@ -80,14 +77,10 @@ export default function FirmPage() {
                                 </div>
                                 <div className="flex-1 text-center md:text-left">
                                     <h2 className="text-3xl font-bold text-primary mb-4">
-                                        Our Mission
+                                        {t('mission_title')}
                                     </h2>
                                     <p className="text-secondary text-lg">
-                                        To empower businesses with transformative technology
-                                        solutions that drive growth, efficiency, and innovation. We
-                                        believe in creating beautiful, functional software that makes
-                                        a real difference in how organizations operate and serve their
-                                        customers.
+                                        {t('mission_desc')}
                                     </p>
                                 </div>
                             </div>
@@ -102,7 +95,7 @@ export default function FirmPage() {
                         className="mb-16"
                     >
                         <h2 className="text-3xl font-bold text-primary text-center mb-12">
-                            Our Core Values
+                            {t('values_title')}
                         </h2>
                         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                             {values.map((value, index) => {
@@ -151,32 +144,29 @@ export default function FirmPage() {
                                 </div>
                                 <div className="flex-1 text-center md:text-left">
                                     <h2 className="text-3xl font-bold text-primary mb-4">
-                                        Our Team
+                                        {t('team_title')}
                                     </h2>
                                     <p className="text-secondary text-lg mb-6">
-                                        We're a diverse team of designers, developers, and strategists
-                                        passionate about creating exceptional digital experiences. With
-                                        expertise spanning multiple industries and technologies, we
-                                        bring a wealth of knowledge to every project.
+                                        {t('team_desc')}
                                     </p>
                                     <div className="grid grid-cols-3 gap-6 text-center">
                                         <div>
                                             <div className="text-3xl font-bold bg-gradient-to-r from-azure to-electric bg-clip-text text-transparent mb-1">
                                                 25+
                                             </div>
-                                            <p className="text-secondary text-sm">Team Members</p>
+                                            <p className="text-secondary text-sm">{t('team_members')}</p>
                                         </div>
                                         <div>
                                             <div className="text-3xl font-bold bg-gradient-to-r from-azure to-electric bg-clip-text text-transparent mb-1">
                                                 10+
                                             </div>
-                                            <p className="text-secondary text-sm">Years Experience</p>
+                                            <p className="text-secondary text-sm">{t('years_experience')}</p>
                                         </div>
                                         <div>
                                             <div className="text-3xl font-bold bg-gradient-to-r from-azure to-electric bg-clip-text text-transparent mb-1">
                                                 15+
                                             </div>
-                                            <p className="text-secondary text-sm">Countries</p>
+                                            <p className="text-secondary text-sm">{t('countries')}</p>
                                         </div>
                                     </div>
                                 </div>
@@ -192,19 +182,18 @@ export default function FirmPage() {
                     >
                         <GlassCard className="p-12 text-center">
                             <h2 className="text-3xl font-bold text-primary mb-4">
-                                Let's Work Together
+                                {t('cta_title')}
                             </h2>
                             <p className="text-secondary text-lg mb-6 max-w-2xl mx-auto">
-                                Ready to start your next project? We'd love to hear from you and
-                                discuss how we can help bring your vision to life.
+                                {t('cta_desc')}
                             </p>
                             <div className="flex gap-4 justify-center flex-wrap">
-                                <GradientButton size="lg">Schedule a Call</GradientButton>
+                                <GradientButton size="lg">{t('schedule_call')}</GradientButton>
                                 <GradientButton
                                     size="lg"
                                     className="!bg-white/60 !text-primary hover:!bg-white/80"
                                 >
-                                    View Portfolio
+                                    {t('view_portfolio')}
                                 </GradientButton>
                             </div>
                         </GlassCard>

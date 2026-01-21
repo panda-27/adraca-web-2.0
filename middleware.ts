@@ -6,7 +6,8 @@ import type { NextRequest } from "next/server";
 const locales = ['en', 'de', 'fr', 'es', 'it', 'ja', 'hi', 'ar'];
 const defaultLocale = 'en';
 
-export function proxy(request: NextRequest) {
+// IMPORTANT: Next.js requires this function to be named "middleware"
+export function middleware(request: NextRequest) {
     const { pathname } = request.nextUrl;
 
     // 1. Ignore internal files
@@ -15,7 +16,7 @@ export function proxy(request: NextRequest) {
     }
 
     // 2. CHECK: Is there ALREADY a supported locale?
-    // We check if the path starts with /en, /de, or /fr
+    // We check if the path starts with /en, /de, /fr, etc.
     const pathnameHasLocale = locales.some(
         (locale) => pathname.startsWith(`/${locale}/`) || pathname === `/${locale}`
     );

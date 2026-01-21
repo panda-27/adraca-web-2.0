@@ -2,41 +2,109 @@
   "Hero": {
     "title": "Au-delà de la Génération.",
     "subtitle": "Conçu pour l'Action.",
-    "description": "Nous ne générons pas seulement des informations; nous concevons une IA agentique qui exécute des flux de travail complexes. Faites passer votre entreprise de données passives à des performances autonomes.",
+    "description": "Nous ne générons pas seulement des insights ; nous concevons une IA Agentique qui exécute des workflows complexes. Faites passer votre entreprise des données passives à la performance autonome.",
     "cta_primary": "Explorer les Solutions Souveraines",
-    "cta_secondary": "Entrer dans le Laboratoire"
+    "cta_secondary": "Entrer dans le Lab"
   },
   "Navbar": {
     "home": "Accueil",
     "solutions": "Solutions",
-    "industries": "Secteurs",
-    "lab": "Le Laboratoire",
-    "firm": "La Firme",
-    "book": "Réserver une Révision"
-  },
-  "Pillars": {
-    "title": "La Différence Adraca",
-    "subtitle": "Trois piliers qui définissent notre approche de l'IA d'entreprise",
-    "engineering": {
-      "title": "Rigueur d'Ingénierie",
-      "description": "Au-delà de 'Stratégie & PoC' vers un déploiement agentique de qualité industrielle."
-    },
-    "sovereign": {
-      "title": "Intelligence Souveraine",
-      "description": "Architecture de structures de données sécurisées pour les États-Unis, l'Europe et l'Inde qui respectent les frontières."
-    },
-    "agentic": {
-      "title": "Flux de Travail Agentiques",
-      "description": "Systèmes autonomes qui agissent, pas seulement générer du texte."
-    }
+    "industries": "Industries",
+    "lab": "Le Lab",
+    "firm": "L'Entreprise",
+    "book": "Réserver un Appel"
   },
   "Difference": {
-    "title": "La différence Adraca",
-    "card1_title": "Rigueur de l'ingénierie",
-    "card1_desc": "Aller au-delà de la « stratégie et PoC » vers un déploiement agentique de qualité industrielle.",
-    "card2_title": "Renseignement souverain",
-    "card2_desc": "Concevoir des structures de données sécurisées pour les États-Unis, l'Europe et l'Inde qui respectent les frontières.",
-    "card3_title": "Flux de travail agents",
-    "card3_desc": "Des systèmes autonomes qui agissent et ne se contentent pas de générer du texte."
+    "title": "La Différence Adraca",
+    "card1_title": "Rigueur d'Ingénierie",
+    "card1_desc": "Au-delà de la Stratégie et du PoC vers un déploiement agentique de qualité industrielle.",
+    "card2_title": "Intelligence Souveraine",
+    "card2_desc": "Architecture de tissus de données sécurisés pour les USA, l'Europe et l'Inde qui respectent les frontières.",
+    "card3_title": "Workflows Agentiques",
+    "card3_desc": "Des systèmes autonomes qui agissent, pas seulement générer du texte."
+  },
+  "Solutions": {
+    "title": "Nos",
+    "title_highlight": "Solutions",
+    "description": "Solutions IA de qualité industrielle architecturées pour les entreprises souveraines. Des workflows autonomes à la gouvernance des données transfrontalières.",
+    "card1_title": "IA Agentique & Automatisation",
+    "card1_desc": "Merchandising Cognitif et Agents de Chaîne d'Approvisionnement Autonomes.",
+    "card2_title": "Fondations de Données Souveraines",
+    "card2_desc": "Tissus de Données Transfrontaliers et Technologies de Protection de la Vie Privée (PETs).",
+    "card3_title": "Gouvernance IA Stratégique",
+    "card3_desc": "Cadres de Conformité EU AI Act et Conseils d'IA Responsable.",
+    "card4_title": "Ingénierie IA Enterprise",
+    "card4_desc": "MLOps Évolutif et Modernisation Legacy pour l'IA.",
+    "cta_title": "Prêt à Construire une Intelligence Souveraine ?",
+    "cta_desc": "Concevons un écosystème IA qui respecte votre souveraineté des données tout en offrant une performance autonome.",
+    "cta_button": "Réserver une Revue Stratégique"
+  },
+  "Industries": {
+    "title": "Industries que nous",
+    "title_highlight": "Transformons",
+    "description": "Déploiement d'intelligence souveraine et d'IA agentique dans les secteurs les plus exigeants du monde.",
+    "card1_title": "Biens de Consommation (CGS)",
+    "card1_desc": "Le Détaillant Agentique et l'Hyper-Personnalisation à Grande Échelle.",
+    "card2_title": "Services Financiers",
+    "card2_desc": "Détection Souveraine de Crimes Financiers et Évaluation Algorithmique des Risques.",
+    "card3_title": "Fabrication",
+    "card3_desc": "Maintenance Prédictive 2.0.",
+    "why_title": "Pourquoi le Spécifique à l'Industrie Compte",
+    "domain": "Domaine",
+    "domain_desc": "Expertise approfondie des cadres réglementaires et contraintes opérationnelles",
+    "compliance": "Conformité",
+    "compliance_desc": "Gouvernance intégrée pour les réglementations sectorielles",
+    "scale": "Échelle",
+    "scale_desc": "Architectures éprouvées pour le déploiement enterprise",
+    "cta_title": "Votre Industrie. Notre Expertise.",
+    "cta_desc": "Chaque secteur a des défis uniques. Discutons de comment l'intelligence souveraine peut transformer le vôtre.",
+    "cta_button": "Explorer les Solutions Industrielles"
+  },
+  "Lab": {
+    "title": "Le",
+    "title_highlight": "Lab",
+    "description": "Notre laboratoire d'innovation où nous expérimentons avec les technologies émergentes et repoussons les limites du possible.",
+    "active_experiments": "Actuellement : 12 Expériences Actives",
+    "card1_title": "IA & Machine Learning",
+    "card1_desc": "Expérimentation avec des modèles IA de pointe et algorithmes d'apprentissage automatique pour résoudre des problèmes complexes.",
+    "card2_title": "Edge Computing",
+    "card2_desc": "Développement de systèmes distribués qui rapprochent le calcul des sources de données.",
+    "card3_title": "Expériences Interactives",
+    "card3_desc": "Création d'expériences utilisateur immersives avec animations avancées et interactions en temps réel.",
+    "card4_title": "Technologies Émergentes",
+    "card4_desc": "Recherche et prototypage avec les dernières technologies avant qu'elles ne deviennent mainstream.",
+    "featured": "Projet Vedette",
+    "featured_title": "Système de Design Next-Gen",
+    "featured_desc": "Nous construisons l'avenir du web design avec notre bibliothèque de composants glassmorphiques. Esthétique ultra-propre rencontre animations fluides.",
+    "explore_project": "Explorer le Projet",
+    "view_demo": "Voir la Démo",
+    "collaborate_title": "Intéressé par une Collaboration ?",
+    "collaborate_desc": "Nous recherchons toujours des esprits innovants pour rejoindre nos initiatives de recherche.",
+    "get_involved": "S'Impliquer"
+  },
+  "Firm": {
+    "title": "À Propos de",
+    "title_highlight": "L'Entreprise",
+    "description": "Un cabinet de conseil technologique dédié à la transformation des entreprises grâce à des solutions logicielles innovantes.",
+    "mission_title": "Notre Mission",
+    "mission_desc": "Donner aux entreprises des solutions technologiques transformatrices qui stimulent la croissance, l'efficacité et l'innovation.",
+    "values_title": "Nos Valeurs Fondamentales",
+    "value1_title": "Innovation d'Abord",
+    "value1_desc": "Nous repoussons constamment les limites et adoptons les nouvelles technologies.",
+    "value2_title": "Centré Client",
+    "value2_desc": "Votre succès est notre succès. Nous construisons des partenariats durables.",
+    "value3_title": "Excellence",
+    "value3_desc": "Nous maintenons les plus hauts standards dans tout ce que nous faisons.",
+    "value4_title": "Portée Mondiale",
+    "value4_desc": "Travaillant avec des clients du monde entier, apportant une expertise internationale.",
+    "team_title": "Notre Équipe",
+    "team_desc": "Nous sommes une équipe diversifiée de designers, développeurs et stratèges.",
+    "team_members": "Membres de l'Équipe",
+    "years_experience": "Années d'Expérience",
+    "countries": "Pays",
+    "cta_title": "Travaillons Ensemble",
+    "cta_desc": "Prêt à démarrer votre prochain projet ? Nous serions ravis de vous entendre.",
+    "schedule_call": "Planifier un Appel",
+    "view_portfolio": "Voir le Portfolio"
   }
 }

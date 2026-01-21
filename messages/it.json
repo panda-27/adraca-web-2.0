@@ -2,41 +2,109 @@
   "Hero": {
     "title": "Oltre la Generazione.",
     "subtitle": "Progettato per l'Azione.",
-    "description": "Non generiamo solo approfondimenti; progettiamo IA agentica che esegue flussi di lavoro complessi. Porta la tua azienda da dati passivi a prestazioni autonome.",
+    "description": "Non generiamo solo insights; progettiamo IA Agentica che esegue workflow complessi. Porta la tua azienda da dati passivi a performance autonome.",
     "cta_primary": "Esplora Soluzioni Sovrane",
-    "cta_secondary": "Entra nel Laboratorio"
+    "cta_secondary": "Entra nel Lab"
   },
   "Navbar": {
-    "home": "Casa",
+    "home": "Home",
     "solutions": "Soluzioni",
     "industries": "Industrie",
-    "lab": "Il Laboratorio",
+    "lab": "Il Lab",
     "firm": "L'Azienda",
-    "book": "Prenota Revisione"
-  },
-  "Pillars": {
-    "title": "La Differenza Adraca",
-    "subtitle": "Tre pilastri che definiscono il nostro approccio all'IA aziendale",
-    "engineering": {
-      "title": "Rigore Ingegneristico",
-      "description": "Oltre 'Strategia e PoC' verso il dispiegamento agentico di livello industriale."
-    },
-    "sovereign": {
-      "title": "Intelligenza Sovrana",
-      "description": "Architettura di strutture dati sicure per Stati Uniti, Europa e India che rispettano i confini."
-    },
-    "agentic": {
-      "title": "Flussi di Lavoro Agentici",
-      "description": "Sistemi autonomi che agiscono, non solo generano testo."
-    }
+    "book": "Prenota Consulenza"
   },
   "Difference": {
-    "title": "La differenza di Adraca",
-    "card1_title": "Rigore ingegneristico",
-    "card1_desc": "Andare oltre la \"Strategia e il PoC\" per passare all'implementazione tramite agenti di livello industriale.",
-    "card2_title": "Intelligenza sovrana",
-    "card2_desc": "Progettare strutture di dati sicure per Stati Uniti, Europa e India che rispettino i confini.",
-    "card3_title": "Flussi di lavoro agenti",
-    "card3_desc": "Sistemi autonomi che agiscono, non si limitano a generare testo."
+    "title": "La Differenza Adraca",
+    "card1_title": "Rigore Ingegneristico",
+    "card1_desc": "Oltre Strategia e PoC verso deployment agentico di grado industriale.",
+    "card2_title": "Intelligenza Sovrana",
+    "card2_desc": "Architettura di strutture dati sicure per USA, Europa e India che rispettano i confini.",
+    "card3_title": "Workflow Agentici",
+    "card3_desc": "Sistemi autonomi che agiscono, non solo generano testo."
+  },
+  "Solutions": {
+    "title": "Le Nostre",
+    "title_highlight": "Soluzioni",
+    "description": "Soluzioni IA di grado industriale architettate per imprese sovrane. Da workflow autonomi alla governance dei dati transfrontalieri.",
+    "card1_title": "IA Agentica & Automazione",
+    "card1_desc": "Merchandising Cognitivo e Agenti di Supply Chain Autonomi.",
+    "card2_title": "Fondamenta Dati Sovrane",
+    "card2_desc": "Strutture Dati Transfrontaliere e Tecnologie di Privacy Enhancement (PETs).",
+    "card3_title": "Governance IA Strategica",
+    "card3_desc": "Framework di Compliance EU AI Act e Comitati IA Responsabile.",
+    "card4_title": "Ingegneria IA Enterprise",
+    "card4_desc": "MLOps Scalabile e Modernizzazione Legacy per IA.",
+    "cta_title": "Pronto a Costruire Intelligenza Sovrana?",
+    "cta_desc": "Progettiamo un ecosistema IA che rispetti la tua sovranità dei dati offrendo performance autonome.",
+    "cta_button": "Prenota Revisione Strategica"
+  },
+  "Industries": {
+    "title": "Industrie che",
+    "title_highlight": "Trasformiamo",
+    "description": "Deployment di intelligenza sovrana e IA agentica nei settori più esigenti del mondo.",
+    "card1_title": "Beni di Consumo (CGS)",
+    "card1_desc": "Il Retailer Agentico e Iper-Personalizzazione su Scala.",
+    "card2_title": "Servizi Finanziari",
+    "card2_desc": "Rilevamento Sovrano di Crimini Finanziari e Valutazione Algoritmica del Rischio.",
+    "card3_title": "Manifattura",
+    "card3_desc": "Manutenzione Predittiva 2.0.",
+    "why_title": "Perché la Specificità Industriale Conta",
+    "domain": "Dominio",
+    "domain_desc": "Expertise approfondita in framework normativi e vincoli operativi",
+    "compliance": "Compliance",
+    "compliance_desc": "Governance integrata per regolamenti settoriali",
+    "scale": "Scala",
+    "scale_desc": "Architetture comprovate per deployment enterprise",
+    "cta_title": "La Tua Industria. La Nostra Expertise.",
+    "cta_desc": "Ogni settore ha sfide uniche. Discutiamo come l'intelligenza sovrana può trasformare il tuo.",
+    "cta_button": "Esplora Soluzioni Industriali"
+  },
+  "Lab": {
+    "title": "Il",
+    "title_highlight": "Lab",
+    "description": "Il nostro laboratorio di innovazione dove sperimentiamo con tecnologie emergenti e spingiamo i confini del possibile.",
+    "active_experiments": "Attualmente: 12 Esperimenti Attivi",
+    "card1_title": "IA & Machine Learning",
+    "card1_desc": "Sperimentazione con modelli IA all'avanguardia e algoritmi di machine learning.",
+    "card2_title": "Edge Computing",
+    "card2_desc": "Sviluppo di sistemi distribuiti che avvicinano il calcolo alle fonti dati.",
+    "card3_title": "Esperienze Interattive",
+    "card3_desc": "Creazione di esperienze utente immersive con animazioni avanzate e interazioni in tempo reale.",
+    "card4_title": "Tecnologie Emergenti",
+    "card4_desc": "Ricerca e prototipazione con le ultime tecnologie prima che diventino mainstream.",
+    "featured": "Progetto in Evidenza",
+    "featured_title": "Sistema di Design Next-Gen",
+    "featured_desc": "Stiamo costruendo il futuro del web design con la nostra libreria di componenti glassmorfici.",
+    "explore_project": "Esplora Progetto",
+    "view_demo": "Vedi Demo",
+    "collaborate_title": "Interessato a Collaborare?",
+    "collaborate_desc": "Cerchiamo sempre menti innovative per le nostre iniziative di ricerca.",
+    "get_involved": "Partecipa"
+  },
+  "Firm": {
+    "title": "Chi Siamo",
+    "title_highlight": "L'Azienda",
+    "description": "Una società di consulenza tecnologica dedicata alla trasformazione delle aziende attraverso soluzioni software innovative.",
+    "mission_title": "La Nostra Missione",
+    "mission_desc": "Potenziare le aziende con soluzioni tecnologiche trasformative che guidano crescita, efficienza e innovazione.",
+    "values_title": "I Nostri Valori Fondamentali",
+    "value1_title": "Innovazione Prima",
+    "value1_desc": "Spingiamo costantemente i confini e abbracciamo le nuove tecnologie.",
+    "value2_title": "Orientato al Cliente",
+    "value2_desc": "Il tuo successo è il nostro successo. Costruiamo partnership durature.",
+    "value3_title": "Eccellenza",
+    "value3_desc": "Manteniamo i più alti standard in tutto ciò che facciamo.",
+    "value4_title": "Portata Globale",
+    "value4_desc": "Lavoriamo con clienti in tutto il mondo, portando expertise internazionale.",
+    "team_title": "Il Nostro Team",
+    "team_desc": "Siamo un team diversificato di designer, sviluppatori e strateghi.",
+    "team_members": "Membri del Team",
+    "years_experience": "Anni di Esperienza",
+    "countries": "Paesi",
+    "cta_title": "Lavoriamo Insieme",
+    "cta_desc": "Pronto a iniziare il tuo prossimo progetto? Ci piacerebbe sentirti.",
+    "schedule_call": "Prenota Chiamata",
+    "view_portfolio": "Vedi Portfolio"
   }
 }

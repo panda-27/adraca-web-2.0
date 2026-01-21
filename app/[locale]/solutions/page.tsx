@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslations } from 'next-intl';
 import { GlassCard, GradientButton, Navbar } from "@/components";
 import { motion } from "framer-motion";
 import { Brain, Database, Scale, Code2 } from "lucide-react";
@@ -38,29 +39,28 @@ const scrollReveal = {
 };
 
 export default function SolutionsPage() {
+    const t = useTranslations('Solutions');
+
     const solutions = [
         {
             icon: Brain,
-            title: "Agentic AI & Automation",
-            description:
-                "Cognitive Merchandising and Autonomous Supply Chain Agents.",
+            title: t('card1_title'),
+            description: t('card1_desc'),
         },
         {
             icon: Database,
-            title: "Sovereign Data Foundations",
-            description:
-                "Cross-Border Data Fabrics and Privacy-Enhancing Technologies (PETs).",
+            title: t('card2_title'),
+            description: t('card2_desc'),
         },
         {
             icon: Scale,
-            title: "Strategic AI Governance",
-            description:
-                "EU AI Act Compliance Frameworks and Responsible AI Boards.",
+            title: t('card3_title'),
+            description: t('card3_desc'),
         },
         {
             icon: Code2,
-            title: "Enterprise AI Engineering",
-            description: "Scalable MLOps and Legacy Modernization for AI.",
+            title: t('card4_title'),
+            description: t('card4_desc'),
         },
     ];
 
@@ -80,18 +80,16 @@ export default function SolutionsPage() {
                             variants={fadeUpVariant}
                             className="text-5xl md:text-6xl font-bold text-slate-800 mb-6"
                         >
-                            Our{" "}
+                            {t('title')}{" "}
                             <span className="bg-gradient-to-r from-azure to-electric bg-clip-text text-transparent">
-                                Solutions
+                                {t('title_highlight')}
                             </span>
                         </motion.h1>
                         <motion.p
                             variants={fadeUpVariant}
                             className="text-xl text-slate-600 max-w-3xl mx-auto"
                         >
-                            Industrial-grade AI solutions architected for sovereign
-                            enterprises. From autonomous workflows to cross-border data
-                            governance.
+                            {t('description')}
                         </motion.p>
                     </motion.div>
 
@@ -131,13 +129,12 @@ export default function SolutionsPage() {
                     >
                         <GlassCard className="p-12 text-center group">
                             <h2 className="text-3xl font-bold text-slate-800 mb-4">
-                                Ready to Build Sovereign Intelligence?
+                                {t('cta_title')}
                             </h2>
                             <p className="text-slate-600 text-lg mb-6 max-w-2xl mx-auto">
-                                Let's architect an AI ecosystem that respects your data
-                                sovereignty while delivering autonomous performance.
+                                {t('cta_desc')}
                             </p>
-                            <GradientButton size="lg">Book a Strategic Review</GradientButton>
+                            <GradientButton size="lg">{t('cta_button')}</GradientButton>
                         </GlassCard>
                     </motion.div>
                 </div>

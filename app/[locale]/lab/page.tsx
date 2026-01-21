@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslations } from 'next-intl';
 import { GlassCard, GradientButton, Navbar } from "@/components";
 import { motion } from "framer-motion";
 import {
@@ -12,30 +13,28 @@ import {
 } from "lucide-react";
 
 export default function LabPage() {
+    const t = useTranslations('Lab');
+
     const innovations = [
         {
             icon: Brain,
-            title: "AI & Machine Learning",
-            description:
-                "Experimenting with cutting-edge AI models and machine learning algorithms to solve complex problems.",
+            title: t('card1_title'),
+            description: t('card1_desc'),
         },
         {
             icon: Cpu,
-            title: "Edge Computing",
-            description:
-                "Developing distributed systems that bring computation closer to data sources for faster processing.",
+            title: t('card2_title'),
+            description: t('card2_desc'),
         },
         {
             icon: Sparkles,
-            title: "Interactive Experiences",
-            description:
-                "Creating immersive user experiences with advanced animations and real-time interactions.",
+            title: t('card3_title'),
+            description: t('card3_desc'),
         },
         {
             icon: TestTube,
-            title: "Emerging Technologies",
-            description:
-                "Researching and prototyping with the latest technologies before they hit mainstream.",
+            title: t('card4_title'),
+            description: t('card4_desc'),
         },
     ];
 
@@ -52,19 +51,18 @@ export default function LabPage() {
                         className="text-center mb-16"
                     >
                         <h1 className="text-5xl md:text-6xl font-bold text-primary mb-6">
-                            The{" "}
+                            {t('title')}{" "}
                             <span className="bg-gradient-to-r from-azure to-electric bg-clip-text text-transparent">
-                                Lab
+                                {t('title_highlight')}
                             </span>
                         </h1>
                         <p className="text-xl text-secondary max-w-3xl mx-auto mb-8">
-                            Our innovation laboratory where we experiment with emerging
-                            technologies and push the boundaries of what's possible.
+                            {t('description')}
                         </p>
                         <div className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-azure/10 to-electric/10 rounded-full border border-azure/20">
                             <FlaskConical className="w-5 h-5 text-azure" />
                             <span className="text-primary font-medium">
-                                Currently: 12 Active Experiments
+                                {t('active_experiments')}
                             </span>
                         </div>
                     </motion.div>
@@ -114,20 +112,18 @@ export default function LabPage() {
                                 </div>
                                 <div className="flex-1 text-center md:text-left">
                                     <div className="inline-block px-4 py-1 bg-electric/10 rounded-full text-electric text-sm font-semibold mb-4">
-                                        Featured Project
+                                        {t('featured')}
                                     </div>
                                     <h2 className="text-3xl font-bold text-primary mb-4">
-                                        Next-Gen Design System
+                                        {t('featured_title')}
                                     </h2>
                                     <p className="text-secondary text-lg mb-6">
-                                        We're building the future of web design with our glassmorphic
-                                        component library. Ultra-clean aesthetics meet fluid
-                                        animations powered by Framer Motion.
+                                        {t('featured_desc')}
                                     </p>
                                     <div className="flex gap-4 justify-center md:justify-start">
-                                        <GradientButton>Explore Project</GradientButton>
+                                        <GradientButton>{t('explore_project')}</GradientButton>
                                         <GradientButton className="!bg-white/60 !text-primary hover:!bg-white/80">
-                                            View Demo
+                                            {t('view_demo')}
                                         </GradientButton>
                                     </div>
                                 </div>
@@ -143,13 +139,12 @@ export default function LabPage() {
                     >
                         <GlassCard className="p-12 text-center">
                             <h2 className="text-3xl font-bold text-primary mb-4">
-                                Interested in Collaborating?
+                                {t('collaborate_title')}
                             </h2>
                             <p className="text-secondary text-lg mb-6 max-w-2xl mx-auto">
-                                We're always looking for innovative minds to join our research
-                                initiatives and experimental projects.
+                                {t('collaborate_desc')}
                             </p>
-                            <GradientButton size="lg">Get Involved</GradientButton>
+                            <GradientButton size="lg">{t('get_involved')}</GradientButton>
                         </GlassCard>
                     </motion.div>
                 </div>

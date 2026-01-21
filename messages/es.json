@@ -2,7 +2,7 @@
   "Hero": {
     "title": "Más Allá de la Generación.",
     "subtitle": "Diseñado para la Acción.",
-    "description": "No solo generamos conocimientos; diseñamos IA agéntica que ejecuta flujos de trabajo complejos. Lleve su empresa de datos pasivos a rendimiento autónomo.",
+    "description": "No solo generamos insights; diseñamos IA Agéntica que ejecuta flujos de trabajo complejos. Lleve su empresa de datos pasivos a rendimiento autónomo.",
     "cta_primary": "Explorar Soluciones Soberanas",
     "cta_secondary": "Entrar al Laboratorio"
   },
@@ -11,32 +11,100 @@
     "solutions": "Soluciones",
     "industries": "Industrias",
     "lab": "El Laboratorio",
-    "firm": "La Firma",
-    "book": "Reservar Revisión"
-  },
-  "Pillars": {
-    "title": "La Diferencia de Adraca",
-    "subtitle": "Tres pilares que definen nuestro enfoque de IA empresarial",
-    "engineering": {
-      "title": "Rigor de Ingeniería",
-      "description": "Más allá de 'Estrategia y PoC' hacia el despliegue agéntico de grado industrial."
-    },
-    "sovereign": {
-      "title": "Inteligencia Soberana",
-      "description": "Arquitectura de estructuras de datos seguras para EE.UU., Europa e India que respetan las fronteras."
-    },
-    "agentic": {
-      "title": "Flujos de Trabajo Agénticos",
-      "description": "Sistemas autónomos que actúan, no solo generan texto."
-    }
+    "firm": "La Empresa",
+    "book": "Reservar Consulta"
   },
   "Difference": {
-    "title": "La diferencia de Adraca",
-    "card1_title": "Rigor de ingeniería",
-    "card1_desc": "Ir más allá de la 'Estrategia y PoC' hacia una implementación agente de nivel industrial.",
-    "card2_title": "Inteligencia soberana",
-    "card2_desc": "Diseñar estructuras de datos seguras para EE. UU., Europa e India que respeten las fronteras.",
-    "card3_title": "Flujos de trabajo agentes",
+    "title": "La Diferencia Adraca",
+    "card1_title": "Rigor de Ingeniería",
+    "card1_desc": "Más allá de Estrategia y PoC hacia implementación agéntica de grado industrial.",
+    "card2_title": "Inteligencia Soberana",
+    "card2_desc": "Arquitectura de estructuras de datos seguras para EE.UU., Europa e India que respetan fronteras.",
+    "card3_title": "Flujos de Trabajo Agénticos",
     "card3_desc": "Sistemas autónomos que actúan, no solo generan texto."
+  },
+  "Solutions": {
+    "title": "Nuestras",
+    "title_highlight": "Soluciones",
+    "description": "Soluciones de IA de grado industrial arquitecturadas para empresas soberanas. Desde flujos de trabajo autónomos hasta gobernanza de datos transfronterizos.",
+    "card1_title": "IA Agéntica & Automatización",
+    "card1_desc": "Merchandising Cognitivo y Agentes de Cadena de Suministro Autónomos.",
+    "card2_title": "Fundamentos de Datos Soberanos",
+    "card2_desc": "Estructuras de Datos Transfronterizas y Tecnologías de Mejora de Privacidad (PETs).",
+    "card3_title": "Gobernanza de IA Estratégica",
+    "card3_desc": "Marcos de Cumplimiento de EU AI Act y Juntas de IA Responsable.",
+    "card4_title": "Ingeniería de IA Empresarial",
+    "card4_desc": "MLOps Escalable y Modernización Legacy para IA.",
+    "cta_title": "¿Listo para Construir Inteligencia Soberana?",
+    "cta_desc": "Diseñemos un ecosistema de IA que respete su soberanía de datos mientras entrega rendimiento autónomo.",
+    "cta_button": "Reservar Revisión Estratégica"
+  },
+  "Industries": {
+    "title": "Industrias que",
+    "title_highlight": "Transformamos",
+    "description": "Implementando inteligencia soberana e IA agéntica en los sectores más exigentes del mundo.",
+    "card1_title": "Bienes de Consumo (CGS)",
+    "card1_desc": "El Minorista Agéntico e Hiperpersonalización a Escala.",
+    "card2_title": "Servicios Financieros",
+    "card2_desc": "Detección Soberana de Delitos Financieros y Evaluación Algorítmica de Riesgos.",
+    "card3_title": "Manufacturación",
+    "card3_desc": "Mantenimiento Predictivo 2.0.",
+    "why_title": "Por Qué lo Específico de la Industria Importa",
+    "domain": "Dominio",
+    "domain_desc": "Experiencia profunda en marcos regulatorios y restricciones operacionales",
+    "compliance": "Cumplimiento",
+    "compliance_desc": "Gobernanza integrada para regulaciones sectoriales",
+    "scale": "Escala",
+    "scale_desc": "Arquitecturas probadas para implementación empresarial",
+    "cta_title": "Su Industria. Nuestra Experiencia.",
+    "cta_desc": "Cada sector tiene desafíos únicos. Discutamos cómo la inteligencia soberana puede transformar el suyo.",
+    "cta_button": "Explorar Soluciones de Industria"
+  },
+  "Lab": {
+    "title": "El",
+    "title_highlight": "Laboratorio",
+    "description": "Nuestro laboratorio de innovación donde experimentamos con tecnologías emergentes y empujamos los límites de lo posible.",
+    "active_experiments": "Actualmente: 12 Experimentos Activos",
+    "card1_title": "IA & Machine Learning",
+    "card1_desc": "Experimentando con modelos de IA de vanguardia y algoritmos de aprendizaje automático.",
+    "card2_title": "Edge Computing",
+    "card2_desc": "Desarrollando sistemas distribuidos que acercan la computación a las fuentes de datos.",
+    "card3_title": "Experiencias Interactivas",
+    "card3_desc": "Creando experiencias de usuario inmersivas con animaciones avanzadas e interacciones en tiempo real.",
+    "card4_title": "Tecnologías Emergentes",
+    "card4_desc": "Investigando y prototipando con las últimas tecnologías antes de que se vuelvan mainstream.",
+    "featured": "Proyecto Destacado",
+    "featured_title": "Sistema de Diseño Next-Gen",
+    "featured_desc": "Estamos construyendo el futuro del diseño web con nuestra biblioteca de componentes glassmórficos.",
+    "explore_project": "Explorar Proyecto",
+    "view_demo": "Ver Demo",
+    "collaborate_title": "¿Interesado en Colaborar?",
+    "collaborate_desc": "Siempre buscamos mentes innovadoras para unirse a nuestras iniciativas de investigación.",
+    "get_involved": "Involucrarse"
+  },
+  "Firm": {
+    "title": "Sobre",
+    "title_highlight": "La Empresa",
+    "description": "Una consultora tecnológica dedicada a transformar empresas a través de soluciones de software innovadoras.",
+    "mission_title": "Nuestra Misión",
+    "mission_desc": "Empoderar a las empresas con soluciones tecnológicas transformadoras que impulsen el crecimiento, la eficiencia y la innovación.",
+    "values_title": "Nuestros Valores Fundamentales",
+    "value1_title": "Innovación Primero",
+    "value1_desc": "Constantemente empujamos límites y adoptamos nuevas tecnologías.",
+    "value2_title": "Centrado en el Cliente",
+    "value2_desc": "Su éxito es nuestro éxito. Construimos asociaciones duraderas.",
+    "value3_title": "Excelencia",
+    "value3_desc": "Mantenemos los más altos estándares en todo lo que hacemos.",
+    "value4_title": "Alcance Global",
+    "value4_desc": "Trabajando con clientes de todo el mundo, aportando experiencia internacional.",
+    "team_title": "Nuestro Equipo",
+    "team_desc": "Somos un equipo diverso de diseñadores, desarrolladores y estrategas.",
+    "team_members": "Miembros del Equipo",
+    "years_experience": "Años de Experiencia",
+    "countries": "Países",
+    "cta_title": "Trabajemos Juntos",
+    "cta_desc": "¿Listo para comenzar su próximo proyecto? Nos encantaría saber de usted.",
+    "schedule_call": "Programar Llamada",
+    "view_portfolio": "Ver Portafolio"
   }
 }

@@ -4,6 +4,7 @@ import { getMessages } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/src/i18n/routing';
 import { setRequestLocale } from 'next-intl/server';
+import { ChatInterface } from '@/components/chat/chat-interface';
 
 export default async function LocaleLayout({
     children,
@@ -31,6 +32,7 @@ export default async function LocaleLayout({
             <body className="antialiased min-h-screen bg-slate-50">
                 <NextIntlClientProvider locale={locale} messages={messages}>
                     {children}
+                    <ChatInterface />
                 </NextIntlClientProvider>
             </body>
         </html>

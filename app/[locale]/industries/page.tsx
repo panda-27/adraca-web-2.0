@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslations } from 'next-intl';
 import { GlassCard, GradientButton, Navbar } from "@/components";
 import { motion } from "framer-motion";
 import { ShoppingBag, Landmark, Factory } from "lucide-react";
@@ -38,22 +39,23 @@ const scrollReveal = {
 };
 
 export default function IndustriesPage() {
+    const t = useTranslations('Industries');
+
     const industries = [
         {
             icon: ShoppingBag,
-            title: "Consumer Goods (CGS)",
-            description: "The Agentic Retailer & Hyper-Personalization at Scale.",
+            title: t('card1_title'),
+            description: t('card1_desc'),
         },
         {
             icon: Landmark,
-            title: "Financial Services",
-            description:
-                "Sovereign FinCrime Detection & Algorithmic Risk Assessment.",
+            title: t('card2_title'),
+            description: t('card2_desc'),
         },
         {
             icon: Factory,
-            title: "Manufacturing",
-            description: "Predictive Maintenance 2.0.",
+            title: t('card3_title'),
+            description: t('card3_desc'),
         },
     ];
 
@@ -73,17 +75,16 @@ export default function IndustriesPage() {
                             variants={fadeUpVariant}
                             className="text-5xl md:text-6xl font-bold text-slate-800 mb-6"
                         >
-                            Industries We{" "}
+                            {t('title')}{" "}
                             <span className="bg-gradient-to-r from-azure to-electric bg-clip-text text-transparent">
-                                Transform
+                                {t('title_highlight')}
                             </span>
                         </motion.h1>
                         <motion.p
                             variants={fadeUpVariant}
                             className="text-xl text-slate-600 max-w-3xl mx-auto"
                         >
-                            Deploying sovereign intelligence and agentic AI across the world's
-                            most demanding sectors.
+                            {t('description')}
                         </motion.p>
                     </motion.div>
 
@@ -123,7 +124,7 @@ export default function IndustriesPage() {
                     >
                         <GlassCard className="p-12 group">
                             <h2 className="text-3xl font-bold text-slate-800 mb-6 text-center">
-                                Why Industry-Specific Matters
+                                {t('why_title')}
                             </h2>
                             <motion.div
                                 variants={staggerContainer}
@@ -134,27 +135,26 @@ export default function IndustriesPage() {
                             >
                                 <motion.div variants={fadeUpVariant}>
                                     <div className="text-4xl font-bold bg-gradient-to-r from-azure to-electric bg-clip-text text-transparent mb-2">
-                                        Domain
+                                        {t('domain')}
                                     </div>
                                     <p className="text-slate-600">
-                                        Deep expertise in regulatory frameworks and operational
-                                        constraints
+                                        {t('domain_desc')}
                                     </p>
                                 </motion.div>
                                 <motion.div variants={fadeUpVariant}>
                                     <div className="text-4xl font-bold bg-gradient-to-r from-azure to-electric bg-clip-text text-transparent mb-2">
-                                        Compliance
+                                        {t('compliance')}
                                     </div>
                                     <p className="text-slate-600">
-                                        Built-in governance for sector-specific regulations
+                                        {t('compliance_desc')}
                                     </p>
                                 </motion.div>
                                 <motion.div variants={fadeUpVariant}>
                                     <div className="text-4xl font-bold bg-gradient-to-r from-azure to-electric bg-clip-text text-transparent mb-2">
-                                        Scale
+                                        {t('scale')}
                                     </div>
                                     <p className="text-slate-600">
-                                        Proven architectures for enterprise-grade deployment
+                                        {t('scale_desc')}
                                     </p>
                                 </motion.div>
                             </motion.div>
@@ -171,13 +171,12 @@ export default function IndustriesPage() {
                     >
                         <GlassCard className="p-12">
                             <h2 className="text-3xl font-bold text-slate-800 mb-4">
-                                Your Industry. Our Expertise.
+                                {t('cta_title')}
                             </h2>
                             <p className="text-slate-600 text-lg mb-6 max-w-2xl mx-auto">
-                                Every sector has unique challenges. Let's discuss how sovereign
-                                intelligence can transform yours.
+                                {t('cta_desc')}
                             </p>
-                            <GradientButton size="lg">Explore Industry Solutions</GradientButton>
+                            <GradientButton size="lg">{t('cta_button')}</GradientButton>
                         </GlassCard>
                     </motion.div>
                 </div>
